@@ -1,0 +1,103 @@
+{
+  "users": {
+    "8030572845": {
+      "id": 8030572845,
+      "username": "Laziz_2015_67",
+      "firstName": "™Laziz ²¹⁵",
+      "status": "free",
+      "subscriptionEnd": null,
+      "autoReplyActive": false,
+      "linkedUser": null,
+      "createdAt": "2026-05-16T13:56:01.256Z",
+      "linkedProfile": "@💳 1 Oylik To'lov",
+      "autoReplies": [
+        "/laziz",
+        "/laziz",
+        "/laziz",
+        "/laziz",
+        "/laziz",
+        "/laziz",
+        "/laziz",
+        "/laziz",
+        "/laziz",
+        "/laziz"
+      ]
+    },
+    "5678567949": {
+      "id": 5678567949,
+      "username": "Nomalum",
+      "firstName": "Muhammadjon",
+      "status": "free",
+      "subscriptionEnd": null,
+      "autoReplyActive": false,
+      "linkedUser": null,
+      "createdAt": "2026-05-16T14:02:23.726Z"
+    },
+    "6950346918": {
+      "id": 6950346918,
+      "username": "abdulfattox_qurbonov",
+      "firstName": "𝓐𝓫𝓭𝓾𝓵𝓯𝓪𝓽𝓽𝓸𝓱",
+      "status": "free",
+      "subscriptionEnd": null,
+      "autoReplyActive": false,
+      "linkedProfile": "@/start",
+      "autoReplies": [
+        "/start",
+        "/start",
+        "👤 Profilni Ulash",
+        "💳 1 Oylik To'lov",
+        "/laziz",
+        "💳 1 Oylik To'lov",
+        "👤 Profilni Ulash",
+        "👤 Profilni Ulash",
+        "👤 Profilni Ulash",
+        "👤 Profilni Ulash"
+      ],
+      "createdAt": "2026-05-16T14:49:54.721Z"
+    },
+    "7483287151": {
+      "id": 7483287151,
+      "username": "Id_absolyut",
+      "firstName": "Abdurahmon | Developer",
+      "status": "free",
+      "subscriptionEnd": null,
+      "autoReplyActive": false,
+      "linkedProfile": null,
+      "autoReplies": [],
+      "createdAt": "2026-05-16T14:53:18.428Z"
+    },
+    "8514200916": {
+      "id": 8514200916,
+      "username": "jazolayman",
+      "firstName": "ᯤ̸7 𝘽𝙊𝘽𝙐𝙍",
+      "status": "free",
+      "subscriptionEnd": null,
+      "autoReplyActive": false,
+      "linkedProfile": "@💳 1 Oylik To'lov",
+      "autoReplies": [],
+      "createdAt": "2026-05-16T14:55:10.033Z"
+    },
+    "8201674543": {
+      "id": 8201674543,
+      "username": "bshaxriyor",
+      "firstName": "Shaxriyor",
+      "status": "free",
+      "subscriptionEnd": null,
+      "autoReplyActive": false,
+      "linkedProfile": null,
+      "autoReplies": [],
+      "createdAt": "2026-05-16T15:34:36.803Z"
+    }
+  },
+  "payments": {
+    "8030572845": {
+      "userId": 8030572845,
+      "username": "Laziz_2015_67",
+      "linkedProfile": "@💳 1 Oylik To'lov",
+      "amount": 15000,
+      "status": "waiting",
+      "createdAt": "2026-05-16T14:45:34.350Z"
+    }
+  },
+  "autoReplies": {}
+}

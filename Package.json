@@ -1,0 +1,24 @@
+{
+    "name": "auto-yazuv-bot",
+    "version": "1.0.0",
+    "description": "Avtomatik Javob Beruvchi Telegram Bot",
+    "main": "telegram_bot.js",
+    "scripts": {
+        "start": "node telegram_bot.js",
+        "dev": "nodemon telegram_bot.js"
+    },
+    "keywords": [
+        "telegram",
+        "bot",
+        "auto-reply",
+        "uzbek"
+    ],
+    "author": "Laziz",
+    "license": "MIT",
+    "dependencies": {
+        "node-telegram-bot-api": "^0.63.0"
+    },
+    "devDependencies": {
+        "nodemon": "^3.0.1"
+    }
+}
